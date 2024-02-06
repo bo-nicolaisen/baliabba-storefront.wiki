@@ -1,3 +1,4 @@
+# Landing page
 ## createLoadingScreen
     Dependencies:  domelement id to build in, loading graphics url.
     Create dom element for graphics
