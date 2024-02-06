@@ -4,15 +4,14 @@
     create dom element for text.
 
 ## GetCategoryData
-Dependencies: API url.
-send request to api url
-when recieved data, convert data to readable format
-
-send data to reciveCategoryData
+    Dependencies: API url.
+    send request to api url
+    when recieved data, convert data to readable format
+    send data to reciveCategoryData
 
 ## reciveCategoryData
-Dependencies: data
-is data as expected
+    Dependencies: data
+    is data as expected
     send data to BuildNavBar
-else
+    else
     send data to errorSystem
