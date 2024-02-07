@@ -12,7 +12,7 @@
 
 ## reciveCategoryData
     Dependencies: data
-    is data as expected
-    send data to BuildNavBar
-    else
-    send data to errorSystem
+    * is data as expected
+    * send data to BuildNavBar
+    * else
+    * end data to errorSystem
