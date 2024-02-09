@@ -16,3 +16,14 @@
     * send data to BuildNavBar
     * else
     * end data to errorSystem
+
+## errorSystem
+    Dependencies: data text
+    Log text to console as error
+    call BuildErrorMessage
+
+## BuildErrorMessage
+   Create a section with the text "sorry something went wrong"
+   Create button with text "get back to safty" with link to landing page
+
+
