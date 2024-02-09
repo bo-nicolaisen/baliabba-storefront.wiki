@@ -23,7 +23,7 @@
     call BuildErrorMessage
 
 ## BuildErrorMessage
-   Create a section with the text "sorry something went wrong"
-   Create button with text "get back to safty" with link to landing page
+    Create a section with the text "sorry something went wrong"
+    Create button with text "get back to safty" with link to landing page
 
 
